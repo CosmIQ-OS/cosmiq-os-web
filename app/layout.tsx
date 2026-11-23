@@ -99,6 +99,9 @@ try {
                 <Link href="/services">Services</Link>
               </li>
               <li>
+                <Link href="/products">Products</Link>
+              </li>
+              <li>
                 <Link href="/demo">Demo</Link>
               </li>
               <li>

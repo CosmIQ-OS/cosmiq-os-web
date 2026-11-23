@@ -11,5 +11,6 @@ export const SITE_DESCRIPTION =
 export const NAV = [
   { href: "/#vision", label: "Vision" },
   { href: "/services", label: "Services" },
+  { href: "/products", label: "Products" },
   { href: "/demo", label: "Demo" },
 ];
