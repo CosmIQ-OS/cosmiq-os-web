@@ -24,6 +24,9 @@ export default defineConfig({
       PGLITE_DIR: "memory://",
       DATABASE_URL: "",
       VERCEL: "",
+      // Never forward E2E lead submissions to a real engine. Port 3999 is unused,
+      // so forwarding fails fast while the local enquiry save path still succeeds.
+      CUSTOMER_ENGINE_URL: "http://127.0.0.1:3999",
       DEMO_ACCESS_CODE: "playwright-demo-code",
       GEMINI_API_KEY: "",
       RESEND_API_KEY: "test-resend-key",

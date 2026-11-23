@@ -14,7 +14,7 @@ export default function GrowthDiagram() {
         <div className="growth-icon-stage">
           <RotatingCube className="growth-cube-svg" size={116} speed={0.5} />
         </div>
-        <span className="growth-node-title">AI Agent</span>
+        <span className="growth-node-title">Cosmiq OS</span>
         <span className="growth-node-sub">24/7 safe automation</span>
       </div>
 
