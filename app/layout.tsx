@@ -109,13 +109,13 @@ try {
               </li>
               <li>
                 <a
-                  href="https://wa.me/919847594827"
+                  href="https://wa.me/919895574573"
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label="Chat with CosmIQ OS on WhatsApp"
                   style={{ color: "var(--accent-primary, #ff5a1f)", fontWeight: 600 }}
                 >
-                  WhatsApp: +91 98475 94827
+                  WhatsApp: +91 98955 74573
                 </a>
               </li>
               <li>

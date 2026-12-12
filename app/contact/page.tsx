@@ -32,14 +32,14 @@ export default function Contact() {
             <span className="contact-links-label">Direct WhatsApp</span>
             <div className="contact-links-row">
               <a
-                href="https://wa.me/919847594827"
+                href="https://wa.me/919895574573"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="btn solid btn-sm"
                 style={{ display: "inline-flex", alignItems: "center", gap: 8 }}
               >
                 <WhatsAppIcon size={16} />
-                <span>Chat on WhatsApp: +91 98475 94827 →</span>
+                <span>Chat on WhatsApp: +91 98955 74573 →</span>
               </a>
             </div>
 

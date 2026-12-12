@@ -37,13 +37,13 @@ export default function MobileMenu({ links }: { links: { href: string; label: st
         {links.map((l) => <a key={l.href} href={l.href}>{l.label}</a>)}
         <a href="/contact">Request a pilot</a>
         <a
-          href="https://wa.me/919847594827"
+          href="https://wa.me/919895574573"
           target="_blank"
           rel="noopener noreferrer"
           style={{ display: "flex", alignItems: "center", gap: 8, color: "var(--accent-primary, #ff5a1f)", fontWeight: 600 }}
         >
           <WhatsAppIcon size={16} />
-          <span>WhatsApp: +91 98475 94827</span>
+          <span>WhatsApp: +91 98955 74573</span>
         </a>
       </nav>
     </details>
